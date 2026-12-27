@@ -1,7 +1,5 @@
-A direct top-down 2D vector illustration of an ordinary circular ceramic mug, rendered strictly in crisp, uniform black outlines on a pure white background. 
+A flat 2D graphic illustration depicting a pair of classic metal office scissors behaving as an alert, stalking wading bird, captured from an extreme low-angle macro perspective. 
 
-The mug is defined by two concentric circles representing the rim, with a single smooth, rounded geometric handle protruding seamlessly from the right side. Contained entirely within the mug’s inner circle, instead of coffee, is an intricate miniature archipelago. 
+The two pointed steel blades act as long, spindly stilt legs creeping forward; the forward blade tip is positioned dramatically in the ultra-close foreground, establishing exaggerated depth through scale. The central pivot screw is stylized into a single, clean circular eye. Rising above, the dual oblong finger loops sweep backward like an elegant plumage crest or poised insectoid wings. 
 
-A central island is rendered with clean, stylized topographic contour curves. At the island's edge stands a tiny, minimal lighthouse composed of simple rectangles and a micro-circle dome. Scattered across the landmass are tiny geometric cubes representing buildings, linked by a thin, flowing path. Surrounding the island, the open space is marked by subtle, concentric ripple rings and two miniature sailboats constructed from sharp, clean triangles. 
-
-The entire piece is flat, graphic, and deliberately composed with precise line weight, featuring no fills, gray tones, shading, shadows, hatching, or text.
+The composition relies purely on bold, deliberate black outlines over a solid, seamless white background. Clean geometric shapes and flowing vector-style curves define the entire form, utilizing striking positive and negative space with empty white interiors. The subject remains strictly flat and graphic, with no three-dimensional rendering, no perspective shading, no gray values, no shadows, no hatching, and no surface textures.
